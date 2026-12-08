@@ -31,4 +31,6 @@ Vary the following independently:
 - Avoid measuring debug builds; use Release and record compiler optimization level.
 - SIFT1M ground truth and brute-force exact results can both support recall evaluation, but document the chosen reference.
 
-The current `ann_cli evaluate` command reports mean query times and mean recall only. It is suitable for early development, **not yet final research-grade benchmarking**. We will add warmups, percentiles, and exportable CSV later.
+The current `ann_cli evaluate` command reports mean query times and mean recall only. It is suitable for early development, **not yet final research-grade benchmarking**.
+
+`ann_cli bench` does provide warmups and median/p95 search latency. Choose `--backend serial` or `--backend openmp`, and set `OMP_NUM_THREADS` and `OMP_DYNAMIC=FALSE` for controlled OpenMP trials. The reported `max_threads` is the runtime's upper bound, not a measurement of actual team size. Benchmark output describes one query at a time (batch size and query concurrency are both one); worker threads collaborate within a query. Search only is timed. For build comparisons, `ann_cli build` reports `train_seconds`, excluding CSV input and index serialization. Keep build options and input fixed and repeat each run. SIMD floating-point reductions may produce small distance differences and alter near ties, so verify recall and rankings as well as latency. See the README for build and command examples.

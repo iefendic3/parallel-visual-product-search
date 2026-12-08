@@ -25,15 +25,21 @@ struct Neighbor {
     float squared_distance;
 };
 
+enum class Backend { serial, openmp };
+bool openmp_available();
+int openmp_max_threads();
+
 struct BuildOptions {
     std::size_t clusters = 4;
     std::size_t iterations = 20;
     std::size_t train_size = 20000; // cap on sampled training rows; 0 means all
     std::uint64_t seed = 42;
+    Backend backend = Backend::serial;
 };
 
 float squared_l2(const float* a, const float* b, std::size_t dimensions);
-std::vector<Neighbor> exact_topk(const Dataset& dataset, const std::vector<float>& query, std::size_t k);
+std::vector<Neighbor> exact_topk(const Dataset& dataset, const std::vector<float>& query, std::size_t k,
+                                 Backend backend = Backend::serial);
 float recall_at_k(const std::vector<Neighbor>& retrieved, const std::vector<Neighbor>& exact, std::size_t k);
 
 class IvfFlatIndex {
@@ -42,7 +48,8 @@ public:
     static IvfFlatIndex load(const std::string& filename);
     void save(const std::string& filename) const;
 
-    std::vector<Neighbor> search(const std::vector<float>& query, std::size_t k, std::size_t nprobe) const;
+    std::vector<Neighbor> search(const std::vector<float>& query, std::size_t k, std::size_t nprobe,
+                                 Backend backend = Backend::serial) const;
     const Dataset& dataset() const { return dataset_; }
     std::size_t clusters() const { return lists_.size(); }
     const std::vector<std::vector<std::uint32_t>>& lists() const { return lists_; }

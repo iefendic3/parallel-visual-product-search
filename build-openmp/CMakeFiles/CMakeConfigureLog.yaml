@@ -1,0 +1,2530 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/sbin/"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/condabin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/Users/ibrahimefendic/.rbenv/shims/"
+      - "/Users/ibrahimefendic/.rbenv/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/ibrahimefendic/.dotnet/tools/"
+    searched_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/uname"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/sbin/uname"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/uname"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/uname"
+      - "/Users/ibrahimefendic/miniforge3/condabin/uname"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/uname"
+      - "/Users/ibrahimefendic/.rbenv/shims/uname"
+      - "/Users/ibrahimefendic/.rbenv/bin/uname"
+      - "/usr/local/bin/uname"
+      - "/System/Cryptexes/App/usr/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin"
+        - "/Users/ibrahimefendic/miniforge3/condabin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineSystem.cmake:220 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Darwin - 25.5.0 - arm64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeNinjaFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Program used to build from build.ninja files."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ninja-build"
+      - "ninja"
+      - "samu"
+    candidate_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/sbin/"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/condabin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/Users/ibrahimefendic/.rbenv/shims/"
+      - "/Users/ibrahimefendic/.rbenv/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/ibrahimefendic/.dotnet/tools/"
+    searched_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/ninja-build"
+    found: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/ninja"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin"
+        - "/Users/ibrahimefendic/miniforge3/condabin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCompiler.cmake:73 (find_program)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER"
+    description: "CXX compiler"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang++"
+    candidate_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/sbin/"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/condabin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/Users/ibrahimefendic/.rbenv/shims/"
+      - "/Users/ibrahimefendic/.rbenv/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/ibrahimefendic/.dotnet/tools/"
+    found: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang++"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin"
+        - "/Users/ibrahimefendic/miniforge3/condabin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/"
+    found: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin"
+        - "/Users/ibrahimefendic/miniforge3/condabin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang++ 
+      Build flags: -ftree-vectorize;-fPIC;-fstack-protector-strong;-O2;-pipe;-stdlib=libc++;-fvisibility-inlines-hidden;-fmessage-length=0;-isystem;/Users/ibrahimefendic/miniforge3/envs/ann-openmp/include
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is Clang, found in:
+        /Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/4.5.1/CompilerIdCXX/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:323 (message)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Detecting CXX compiler apple sysroot: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang++" "-ftree-vectorize" "-fPIC" "-fstack-protector-strong" "-O2" "-pipe" "-stdlib=libc++" "-fvisibility-inlines-hidden" "-fmessage-length=0" "-isystem" "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/include" "-E" "apple-sdk.cpp"
+        # 1 "apple-sdk.cpp"
+        # 1 "<built-in>" 1
+        # 1 "<built-in>" 3
+        # 548 "<built-in>" 3
+        # 1 "<command line>" 1
+        # 1 "<built-in>" 2
+        # 1 "apple-sdk.cpp" 2
+        # 1 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 1 3 4
+        # 89 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 3 4
+        # 1 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
+        # 90 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 2 3 4
+        # 1 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/TargetConditionals.h" 1 3 4
+        # 91 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 2 3 4
+        # 207 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 3 4
+        # 1 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/Availability.h" 1 3 4
+        # 196 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/Availability.h" 3 4
+        # 1 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
+        # 197 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+        # 1 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 1 3 4
+        # 33 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 3 4
+        # 1 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
+        # 34 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 2 3 4
+        # 198 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+        # 1 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 1 3 4
+        # 34 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 3 4
+        # 1 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 1 3 4
+        # 35 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 2 3 4
+        # 199 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+        # 208 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 2 3 4
+        # 2 "apple-sdk.cpp" 2
+        
+        
+      Found apple sysroot: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm64-apple-darwin20.0.0-ar"
+      - "ar"
+    candidate_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/condabin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/Users/ibrahimefendic/.rbenv/shims/"
+      - "/Users/ibrahimefendic/.rbenv/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/ibrahimefendic/.dotnet/tools/"
+    found: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-ar"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin"
+        - "/Users/ibrahimefendic/miniforge3/condabin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "llvm-ranlib"
+      - "arm64-apple-darwin20.0.0-ranlib"
+      - "ranlib"
+    candidate_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/condabin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/Users/ibrahimefendic/.rbenv/shims/"
+      - "/Users/ibrahimefendic/.rbenv/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/ibrahimefendic/.dotnet/tools/"
+    searched_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/Users/ibrahimefendic/miniforge3/condabin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/Users/ibrahimefendic/.rbenv/shims/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/Users/ibrahimefendic/.rbenv/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/usr/local/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/System/Cryptexes/App/usr/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/usr/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/usr/sbin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/sbin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/opt/homebrew/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/opt/homebrew/sbin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/pkg/env/global/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/Library/Apple/usr/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/usr/local/share/dotnet/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/Users/ibrahimefendic/.dotnet/tools/arm64-apple-darwin20.0.0-llvm-ranlib"
+    found: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/llvm-ranlib"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin"
+        - "/Users/ibrahimefendic/miniforge3/condabin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm64-apple-darwin20.0.0-strip"
+      - "strip"
+    candidate_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/condabin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/Users/ibrahimefendic/.rbenv/shims/"
+      - "/Users/ibrahimefendic/.rbenv/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/ibrahimefendic/.dotnet/tools/"
+    found: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-strip"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin"
+        - "/Users/ibrahimefendic/miniforge3/condabin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm64-apple-darwin20.0.0-ld"
+      - "ld"
+    candidate_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/condabin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/Users/ibrahimefendic/.rbenv/shims/"
+      - "/Users/ibrahimefendic/.rbenv/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/ibrahimefendic/.dotnet/tools/"
+    found: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-ld"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin"
+        - "/Users/ibrahimefendic/miniforge3/condabin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm64-apple-darwin20.0.0-llvm-nm"
+      - "llvm-nm"
+      - "arm64-apple-darwin20.0.0-nm"
+      - "nm"
+    candidate_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/condabin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/Users/ibrahimefendic/.rbenv/shims/"
+      - "/Users/ibrahimefendic/.rbenv/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/ibrahimefendic/.dotnet/tools/"
+    searched_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-llvm-nm"
+      - "/Users/ibrahimefendic/miniforge3/condabin/arm64-apple-darwin20.0.0-llvm-nm"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/arm64-apple-darwin20.0.0-llvm-nm"
+      - "/Users/ibrahimefendic/.rbenv/shims/arm64-apple-darwin20.0.0-llvm-nm"
+      - "/Users/ibrahimefendic/.rbenv/bin/arm64-apple-darwin20.0.0-llvm-nm"
+      - "/usr/local/bin/arm64-apple-darwin20.0.0-llvm-nm"
+      - "/System/Cryptexes/App/usr/bin/arm64-apple-darwin20.0.0-llvm-nm"
+      - "/usr/bin/arm64-apple-darwin20.0.0-llvm-nm"
+      - "/bin/arm64-apple-darwin20.0.0-llvm-nm"
+      - "/usr/sbin/arm64-apple-darwin20.0.0-llvm-nm"
+      - "/sbin/arm64-apple-darwin20.0.0-llvm-nm"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm64-apple-darwin20.0.0-llvm-nm"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm64-apple-darwin20.0.0-llvm-nm"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm64-apple-darwin20.0.0-llvm-nm"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/arm64-apple-darwin20.0.0-llvm-nm"
+      - "/opt/homebrew/bin/arm64-apple-darwin20.0.0-llvm-nm"
+      - "/opt/homebrew/sbin/arm64-apple-darwin20.0.0-llvm-nm"
+      - "/pkg/env/global/bin/arm64-apple-darwin20.0.0-llvm-nm"
+      - "/Library/Apple/usr/bin/arm64-apple-darwin20.0.0-llvm-nm"
+      - "/usr/local/share/dotnet/arm64-apple-darwin20.0.0-llvm-nm"
+      - "/Users/ibrahimefendic/.dotnet/tools/arm64-apple-darwin20.0.0-llvm-nm"
+    found: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/llvm-nm"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin"
+        - "/Users/ibrahimefendic/miniforge3/condabin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm64-apple-darwin20.0.0-llvm-objdump"
+      - "llvm-objdump"
+      - "arm64-apple-darwin20.0.0-objdump"
+      - "objdump"
+    candidate_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/condabin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/Users/ibrahimefendic/.rbenv/shims/"
+      - "/Users/ibrahimefendic/.rbenv/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/ibrahimefendic/.dotnet/tools/"
+    searched_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-llvm-objdump"
+      - "/Users/ibrahimefendic/miniforge3/condabin/arm64-apple-darwin20.0.0-llvm-objdump"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/arm64-apple-darwin20.0.0-llvm-objdump"
+      - "/Users/ibrahimefendic/.rbenv/shims/arm64-apple-darwin20.0.0-llvm-objdump"
+      - "/Users/ibrahimefendic/.rbenv/bin/arm64-apple-darwin20.0.0-llvm-objdump"
+      - "/usr/local/bin/arm64-apple-darwin20.0.0-llvm-objdump"
+      - "/System/Cryptexes/App/usr/bin/arm64-apple-darwin20.0.0-llvm-objdump"
+      - "/usr/bin/arm64-apple-darwin20.0.0-llvm-objdump"
+      - "/bin/arm64-apple-darwin20.0.0-llvm-objdump"
+      - "/usr/sbin/arm64-apple-darwin20.0.0-llvm-objdump"
+      - "/sbin/arm64-apple-darwin20.0.0-llvm-objdump"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm64-apple-darwin20.0.0-llvm-objdump"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm64-apple-darwin20.0.0-llvm-objdump"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm64-apple-darwin20.0.0-llvm-objdump"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/arm64-apple-darwin20.0.0-llvm-objdump"
+      - "/opt/homebrew/bin/arm64-apple-darwin20.0.0-llvm-objdump"
+      - "/opt/homebrew/sbin/arm64-apple-darwin20.0.0-llvm-objdump"
+      - "/pkg/env/global/bin/arm64-apple-darwin20.0.0-llvm-objdump"
+      - "/Library/Apple/usr/bin/arm64-apple-darwin20.0.0-llvm-objdump"
+      - "/usr/local/share/dotnet/arm64-apple-darwin20.0.0-llvm-objdump"
+      - "/Users/ibrahimefendic/.dotnet/tools/arm64-apple-darwin20.0.0-llvm-objdump"
+    found: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/llvm-objdump"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin"
+        - "/Users/ibrahimefendic/miniforge3/condabin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "llvm-objcopy"
+      - "arm64-apple-darwin20.0.0-objcopy"
+      - "objcopy"
+    candidate_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/condabin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/Users/ibrahimefendic/.rbenv/shims/"
+      - "/Users/ibrahimefendic/.rbenv/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/ibrahimefendic/.dotnet/tools/"
+    searched_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "/Users/ibrahimefendic/miniforge3/condabin/arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "/Users/ibrahimefendic/.rbenv/shims/arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "/Users/ibrahimefendic/.rbenv/bin/arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "/usr/local/bin/arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "/System/Cryptexes/App/usr/bin/arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "/usr/bin/arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "/bin/arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "/usr/sbin/arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "/sbin/arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "/opt/homebrew/bin/arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "/opt/homebrew/sbin/arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "/pkg/env/global/bin/arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "/Library/Apple/usr/bin/arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "/usr/local/share/dotnet/arm64-apple-darwin20.0.0-llvm-objcopy"
+      - "/Users/ibrahimefendic/.dotnet/tools/arm64-apple-darwin20.0.0-llvm-objcopy"
+    found: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/llvm-objcopy"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin"
+        - "/Users/ibrahimefendic/miniforge3/condabin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm64-apple-darwin20.0.0-llvm-readelf"
+      - "llvm-readelf"
+      - "arm64-apple-darwin20.0.0-readelf"
+      - "readelf"
+    candidate_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/condabin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/Users/ibrahimefendic/.rbenv/shims/"
+      - "/Users/ibrahimefendic/.rbenv/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/ibrahimefendic/.dotnet/tools/"
+    searched_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-llvm-readelf"
+      - "/Users/ibrahimefendic/miniforge3/condabin/arm64-apple-darwin20.0.0-llvm-readelf"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/arm64-apple-darwin20.0.0-llvm-readelf"
+      - "/Users/ibrahimefendic/.rbenv/shims/arm64-apple-darwin20.0.0-llvm-readelf"
+      - "/Users/ibrahimefendic/.rbenv/bin/arm64-apple-darwin20.0.0-llvm-readelf"
+      - "/usr/local/bin/arm64-apple-darwin20.0.0-llvm-readelf"
+      - "/System/Cryptexes/App/usr/bin/arm64-apple-darwin20.0.0-llvm-readelf"
+      - "/usr/bin/arm64-apple-darwin20.0.0-llvm-readelf"
+      - "/bin/arm64-apple-darwin20.0.0-llvm-readelf"
+      - "/usr/sbin/arm64-apple-darwin20.0.0-llvm-readelf"
+      - "/sbin/arm64-apple-darwin20.0.0-llvm-readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm64-apple-darwin20.0.0-llvm-readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm64-apple-darwin20.0.0-llvm-readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm64-apple-darwin20.0.0-llvm-readelf"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/arm64-apple-darwin20.0.0-llvm-readelf"
+      - "/opt/homebrew/bin/arm64-apple-darwin20.0.0-llvm-readelf"
+      - "/opt/homebrew/sbin/arm64-apple-darwin20.0.0-llvm-readelf"
+      - "/pkg/env/global/bin/arm64-apple-darwin20.0.0-llvm-readelf"
+      - "/Library/Apple/usr/bin/arm64-apple-darwin20.0.0-llvm-readelf"
+      - "/usr/local/share/dotnet/arm64-apple-darwin20.0.0-llvm-readelf"
+      - "/Users/ibrahimefendic/.dotnet/tools/arm64-apple-darwin20.0.0-llvm-readelf"
+    found: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/llvm-readelf"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin"
+        - "/Users/ibrahimefendic/miniforge3/condabin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "llvm-dlltool"
+      - "arm64-apple-darwin20.0.0-dlltool"
+      - "dlltool"
+    candidate_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/condabin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/Users/ibrahimefendic/.rbenv/shims/"
+      - "/Users/ibrahimefendic/.rbenv/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/ibrahimefendic/.dotnet/tools/"
+    searched_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "/Users/ibrahimefendic/miniforge3/condabin/arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "/Users/ibrahimefendic/.rbenv/shims/arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "/Users/ibrahimefendic/.rbenv/bin/arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "/usr/local/bin/arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "/System/Cryptexes/App/usr/bin/arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "/usr/bin/arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "/bin/arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "/usr/sbin/arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "/sbin/arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "/opt/homebrew/bin/arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "/opt/homebrew/sbin/arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "/pkg/env/global/bin/arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "/Library/Apple/usr/bin/arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "/usr/local/share/dotnet/arm64-apple-darwin20.0.0-llvm-dlltool"
+      - "/Users/ibrahimefendic/.dotnet/tools/arm64-apple-darwin20.0.0-llvm-dlltool"
+    found: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/llvm-dlltool"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin"
+        - "/Users/ibrahimefendic/miniforge3/condabin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "llvm-addr2line"
+      - "arm64-apple-darwin20.0.0-addr2line"
+      - "addr2line"
+    candidate_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/condabin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/Users/ibrahimefendic/.rbenv/shims/"
+      - "/Users/ibrahimefendic/.rbenv/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/ibrahimefendic/.dotnet/tools/"
+    searched_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "/Users/ibrahimefendic/miniforge3/condabin/arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "/Users/ibrahimefendic/.rbenv/shims/arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "/Users/ibrahimefendic/.rbenv/bin/arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "/usr/local/bin/arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "/System/Cryptexes/App/usr/bin/arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "/usr/bin/arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "/bin/arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "/usr/sbin/arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "/sbin/arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "/opt/homebrew/bin/arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "/opt/homebrew/sbin/arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "/pkg/env/global/bin/arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "/Library/Apple/usr/bin/arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "/usr/local/share/dotnet/arm64-apple-darwin20.0.0-llvm-addr2line"
+      - "/Users/ibrahimefendic/.dotnet/tools/arm64-apple-darwin20.0.0-llvm-addr2line"
+    found: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/llvm-addr2line"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin"
+        - "/Users/ibrahimefendic/miniforge3/condabin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm64-apple-darwin20.0.0-tapi"
+      - "tapi"
+    candidate_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/condabin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/Users/ibrahimefendic/.rbenv/shims/"
+      - "/Users/ibrahimefendic/.rbenv/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/ibrahimefendic/.dotnet/tools/"
+    searched_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-tapi"
+      - "/Users/ibrahimefendic/miniforge3/condabin/arm64-apple-darwin20.0.0-tapi"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/arm64-apple-darwin20.0.0-tapi"
+      - "/Users/ibrahimefendic/.rbenv/shims/arm64-apple-darwin20.0.0-tapi"
+      - "/Users/ibrahimefendic/.rbenv/bin/arm64-apple-darwin20.0.0-tapi"
+      - "/usr/local/bin/arm64-apple-darwin20.0.0-tapi"
+      - "/System/Cryptexes/App/usr/bin/arm64-apple-darwin20.0.0-tapi"
+      - "/usr/bin/arm64-apple-darwin20.0.0-tapi"
+      - "/bin/arm64-apple-darwin20.0.0-tapi"
+      - "/usr/sbin/arm64-apple-darwin20.0.0-tapi"
+      - "/sbin/arm64-apple-darwin20.0.0-tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm64-apple-darwin20.0.0-tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm64-apple-darwin20.0.0-tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm64-apple-darwin20.0.0-tapi"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/arm64-apple-darwin20.0.0-tapi"
+      - "/opt/homebrew/bin/arm64-apple-darwin20.0.0-tapi"
+      - "/opt/homebrew/sbin/arm64-apple-darwin20.0.0-tapi"
+      - "/pkg/env/global/bin/arm64-apple-darwin20.0.0-tapi"
+      - "/Library/Apple/usr/bin/arm64-apple-darwin20.0.0-tapi"
+      - "/usr/local/share/dotnet/arm64-apple-darwin20.0.0-tapi"
+      - "/Users/ibrahimefendic/.dotnet/tools/arm64-apple-darwin20.0.0-tapi"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/tapi"
+      - "/Users/ibrahimefendic/miniforge3/condabin/tapi"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/tapi"
+      - "/Users/ibrahimefendic/.rbenv/shims/tapi"
+      - "/Users/ibrahimefendic/.rbenv/bin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/System/Cryptexes/App/usr/bin/tapi"
+      - "/usr/bin/tapi"
+      - "/bin/tapi"
+      - "/usr/sbin/tapi"
+      - "/sbin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/tapi"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/tapi"
+      - "/opt/homebrew/bin/tapi"
+      - "/opt/homebrew/sbin/tapi"
+      - "/pkg/env/global/bin/tapi"
+      - "/Library/Apple/usr/bin/tapi"
+      - "/usr/local/share/dotnet/tapi"
+      - "/Users/ibrahimefendic/.dotnet/tools/tapi"
+    found: false
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin"
+        - "/Users/ibrahimefendic/miniforge3/condabin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/Compiler/Clang-FindBinUtils.cmake:26 (find_program)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:208 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_AR"
+    description: "LLVM archiver"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "arm64-apple-darwin20.0.0-llvm-ar23"
+      - "arm64-apple-darwin20.0.0-llvm-ar"
+    candidate_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/condabin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/Users/ibrahimefendic/.rbenv/shims/"
+      - "/Users/ibrahimefendic/.rbenv/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/ibrahimefendic/.dotnet/tools/"
+    searched_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-llvm-ar"
+      - "/Users/ibrahimefendic/miniforge3/condabin/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/Users/ibrahimefendic/miniforge3/condabin/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/Users/ibrahimefendic/miniforge3/condabin/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/Users/ibrahimefendic/miniforge3/condabin/arm64-apple-darwin20.0.0-llvm-ar"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/arm64-apple-darwin20.0.0-llvm-ar"
+      - "/Users/ibrahimefendic/.rbenv/shims/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/Users/ibrahimefendic/.rbenv/shims/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/Users/ibrahimefendic/.rbenv/shims/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/Users/ibrahimefendic/.rbenv/shims/arm64-apple-darwin20.0.0-llvm-ar"
+      - "/Users/ibrahimefendic/.rbenv/bin/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/Users/ibrahimefendic/.rbenv/bin/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/Users/ibrahimefendic/.rbenv/bin/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/Users/ibrahimefendic/.rbenv/bin/arm64-apple-darwin20.0.0-llvm-ar"
+      - "/usr/local/bin/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/usr/local/bin/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/usr/local/bin/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/usr/local/bin/arm64-apple-darwin20.0.0-llvm-ar"
+      - "/System/Cryptexes/App/usr/bin/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/System/Cryptexes/App/usr/bin/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/System/Cryptexes/App/usr/bin/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/System/Cryptexes/App/usr/bin/arm64-apple-darwin20.0.0-llvm-ar"
+      - "/usr/bin/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/usr/bin/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/usr/bin/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/usr/bin/arm64-apple-darwin20.0.0-llvm-ar"
+      - "/bin/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/bin/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/bin/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/bin/arm64-apple-darwin20.0.0-llvm-ar"
+      - "/usr/sbin/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/usr/sbin/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/usr/sbin/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/usr/sbin/arm64-apple-darwin20.0.0-llvm-ar"
+      - "/sbin/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/sbin/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/sbin/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/sbin/arm64-apple-darwin20.0.0-llvm-ar"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm64-apple-darwin20.0.0-llvm-ar"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm64-apple-darwin20.0.0-llvm-ar"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm64-apple-darwin20.0.0-llvm-ar"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/arm64-apple-darwin20.0.0-llvm-ar"
+      - "/opt/homebrew/bin/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/opt/homebrew/bin/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/opt/homebrew/bin/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/opt/homebrew/bin/arm64-apple-darwin20.0.0-llvm-ar"
+      - "/opt/homebrew/sbin/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/opt/homebrew/sbin/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/opt/homebrew/sbin/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/opt/homebrew/sbin/arm64-apple-darwin20.0.0-llvm-ar"
+      - "/pkg/env/global/bin/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/pkg/env/global/bin/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/pkg/env/global/bin/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/pkg/env/global/bin/arm64-apple-darwin20.0.0-llvm-ar"
+      - "/Library/Apple/usr/bin/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/Library/Apple/usr/bin/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/Library/Apple/usr/bin/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/Library/Apple/usr/bin/arm64-apple-darwin20.0.0-llvm-ar"
+      - "/usr/local/share/dotnet/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/usr/local/share/dotnet/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/usr/local/share/dotnet/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/usr/local/share/dotnet/arm64-apple-darwin20.0.0-llvm-ar"
+      - "/Users/ibrahimefendic/.dotnet/tools/arm64-apple-darwin20.0.0-llvm-ar-23.1"
+      - "/Users/ibrahimefendic/.dotnet/tools/arm64-apple-darwin20.0.0-llvm-ar-23"
+      - "/Users/ibrahimefendic/.dotnet/tools/arm64-apple-darwin20.0.0-llvm-ar23"
+      - "/Users/ibrahimefendic/.dotnet/tools/arm64-apple-darwin20.0.0-llvm-ar"
+    found: false
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin"
+        - "/Users/ibrahimefendic/miniforge3/condabin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/Compiler/Clang-FindBinUtils.cmake:41 (find_program)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:208 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_RANLIB"
+    description: "Generate index for LLVM archive"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "arm64-apple-darwin20.0.0-llvm-ranlib"
+    candidate_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/condabin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/Users/ibrahimefendic/.rbenv/shims/"
+      - "/Users/ibrahimefendic/.rbenv/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/ibrahimefendic/.dotnet/tools/"
+    searched_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/Users/ibrahimefendic/miniforge3/condabin/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/Users/ibrahimefendic/miniforge3/condabin/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/Users/ibrahimefendic/miniforge3/condabin/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/Users/ibrahimefendic/miniforge3/condabin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/Users/ibrahimefendic/.rbenv/shims/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/Users/ibrahimefendic/.rbenv/shims/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/Users/ibrahimefendic/.rbenv/shims/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/Users/ibrahimefendic/.rbenv/shims/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/Users/ibrahimefendic/.rbenv/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/Users/ibrahimefendic/.rbenv/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/Users/ibrahimefendic/.rbenv/bin/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/Users/ibrahimefendic/.rbenv/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/usr/local/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/usr/local/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/usr/local/bin/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/usr/local/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/System/Cryptexes/App/usr/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/System/Cryptexes/App/usr/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/System/Cryptexes/App/usr/bin/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/System/Cryptexes/App/usr/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/usr/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/usr/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/usr/bin/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/usr/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/bin/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/usr/sbin/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/usr/sbin/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/usr/sbin/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/usr/sbin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/sbin/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/sbin/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/sbin/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/sbin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/opt/homebrew/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/opt/homebrew/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/opt/homebrew/bin/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/opt/homebrew/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/opt/homebrew/sbin/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/opt/homebrew/sbin/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/opt/homebrew/sbin/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/opt/homebrew/sbin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/pkg/env/global/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/pkg/env/global/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/pkg/env/global/bin/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/pkg/env/global/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/Library/Apple/usr/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/Library/Apple/usr/bin/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/Library/Apple/usr/bin/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/Library/Apple/usr/bin/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/usr/local/share/dotnet/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/usr/local/share/dotnet/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/usr/local/share/dotnet/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/usr/local/share/dotnet/arm64-apple-darwin20.0.0-llvm-ranlib"
+      - "/Users/ibrahimefendic/.dotnet/tools/arm64-apple-darwin20.0.0-llvm-ranlib-23.1"
+      - "/Users/ibrahimefendic/.dotnet/tools/arm64-apple-darwin20.0.0-llvm-ranlib-23"
+      - "/Users/ibrahimefendic/.dotnet/tools/arm64-apple-darwin20.0.0-llvm-ranlib23"
+      - "/Users/ibrahimefendic/.dotnet/tools/arm64-apple-darwin20.0.0-llvm-ranlib"
+    found: false
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin"
+        - "/Users/ibrahimefendic/miniforge3/condabin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/Compiler/Clang-FindBinUtils.cmake:56 (find_program)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:208 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS"
+    description: "`clang-scan-deps` dependency scanner"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm64-apple-darwin20.0.0-clang-scan-deps-23.1"
+      - "arm64-apple-darwin20.0.0-clang-scan-deps-23"
+      - "arm64-apple-darwin20.0.0-clang-scan-deps23"
+      - "arm64-apple-darwin20.0.0-clang-scan-deps"
+      - "clang-scan-deps-23.1"
+      - "clang-scan-deps-23"
+      - "clang-scan-deps23"
+      - "clang-scan-deps"
+    candidate_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/condabin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/Users/ibrahimefendic/.rbenv/shims/"
+      - "/Users/ibrahimefendic/.rbenv/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/ibrahimefendic/.dotnet/tools/"
+    searched_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang-scan-deps-23.1"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang-scan-deps-23"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang-scan-deps23"
+    found: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang-scan-deps"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin"
+        - "/Users/ibrahimefendic/miniforge3/condabin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/Platform/Darwin.cmake:66 (find_program)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeSystemSpecificInformation.cmake:32 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_INSTALL_NAME_TOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "install_name_tool"
+    candidate_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/sbin/"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/condabin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/Users/ibrahimefendic/.rbenv/shims/"
+      - "/Users/ibrahimefendic/.rbenv/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/ibrahimefendic/.dotnet/tools/"
+    searched_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/install_name_tool"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/sbin/install_name_tool"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/install_name_tool"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/install_name_tool"
+      - "/Users/ibrahimefendic/miniforge3/condabin/install_name_tool"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/install_name_tool"
+      - "/Users/ibrahimefendic/.rbenv/shims/install_name_tool"
+      - "/Users/ibrahimefendic/.rbenv/bin/install_name_tool"
+      - "/usr/local/bin/install_name_tool"
+      - "/System/Cryptexes/App/usr/bin/install_name_tool"
+    found: "/usr/bin/install_name_tool"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin"
+        - "/Users/ibrahimefendic/miniforge3/condabin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/CMakeScratch/TryCompile-sorOn6"
+      binary: "/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/CMakeScratch/TryCompile-sorOn6"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang-scan-deps"
+      CMAKE_CXX_FLAGS: "-ftree-vectorize -fPIC -fstack-protector-strong -O2 -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/include"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib -L/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: '/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/CMakeScratch/TryCompile-sorOn6'
+        
+        Run Build Command(s): /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/ninja -v cmTC_5589f
+        [1/2] /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang++   -ftree-vectorize -fPIC -fstack-protector-strong -O2 -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/include  -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk   -v -Wl,-v -MD -MT CMakeFiles/cmTC_5589f.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_5589f.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_5589f.dir/CMakeCXXCompilerABI.cpp.o -c /Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeCXXCompilerABI.cpp
+        clang version 23.1.6
+        Target: arm64-apple-darwin20.0.0
+        Thread model: posix
+        InstalledDir: /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin
+        arm64-apple-darwin20.0: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
+         (in-process)
+         "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/clang-23" -cc1 -triple arm64-apple-macosx15.5.0 -O2 -Wundef-prefix=TARGET_OS_ -Werror=undef-prefix -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf-no-reserve -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=15.5 -fdepfile-entry=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/SDKSettings.json -fcompatibility-qualified-id-block-type-checking -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.4a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -tune-cpu apple-m5 -debugger-tuning=lldb -fdebug-compilation-dir=/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/CMakeScratch/TryCompile-sorOn6 -target-linker-version 956.6 -v -fcoverage-compilation-dir=/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/CMakeScratch/TryCompile-sorOn6 -resource-dir /Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23 -dependency-file CMakeFiles/cmTC_5589f.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_5589f.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/include -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -stdlib=libc++ -internal-isystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/../include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -fdeprecated-macro -ferror-limit 19 -fvisibility-inlines-hidden -stack-protector 2 -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -vectorize-loops -vectorize-slp -fdwarf2-cfi-asm -o CMakeFiles/cmTC_5589f.dir/CMakeCXXCompilerABI.cpp.o -x c++ /Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeCXXCompilerABI.cpp
+        clang -cc1 version 23.1.6 based upon LLVM 23.1.6 default target arm64-apple-darwin25.5.0
+        ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include"
+        ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks"
+        ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /Users/ibrahimefendic/miniforge3/envs/ann-openmp/include
+         /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/../include/c++/v1
+         /Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/include
+         /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include
+         /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)
+        End of search list.
+        [2/2] : && /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang++ -ftree-vectorize -fPIC -fstack-protector-strong -O2 -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/include  -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names -Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib -L/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib -v -Wl,-v CMakeFiles/cmTC_5589f.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_5589f   && :
+        clang version 23.1.6
+        Target: arm64-apple-darwin20.0.0
+        Thread model: posix
+        InstalledDir: /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin
+         "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-ld" -demangle -lto_library /Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.5.0 15.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_5589f -L/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib -search_paths_first -headerpad_max_install_names -headerpad_max_install_names -dead_strip_dylibs -rpath /Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib -v CMakeFiles/cmTC_5589f.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/lib/darwin/libclang_rt.osx.a
+        @(#)PROGRAM:ld  PROJECT:ld64-956.6
+        BUILD 09:52:09 Oct 29 2026
+        configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em riscv32 (tvOS)
+        Library search paths:
+        	/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib
+        	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib
+        Framework search paths:
+        	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:160 (message)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Effective list of requested architectures (possibly empty)  : ""
+      Effective list of architectures found in the ABI info binary: "arm64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/include]
+          add: [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/../include/c++/v1]
+          add: [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/include]
+          add: [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include]
+        end of search list found
+        collapse include dir [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/include] ==> [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/include]
+        collapse include dir [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/../include/c++/v1] ==> [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/include/c++/v1]
+        collapse include dir [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/include] ==> [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/include]
+        collapse include dir [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include] ==> [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include]
+        implicit include dirs: [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/include;/Users/ibrahimefendic/miniforge3/envs/ann-openmp/include/c++/v1;/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/include;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
+        ignore line: [Change Dir: '/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/CMakeScratch/TryCompile-sorOn6']
+        ignore line: []
+        ignore line: [Run Build Command(s): /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/ninja -v cmTC_5589f]
+        ignore line: [[1/2] /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang++   -ftree-vectorize -fPIC -fstack-protector-strong -O2 -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/include  -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk   -v -Wl -v -MD -MT CMakeFiles/cmTC_5589f.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_5589f.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_5589f.dir/CMakeCXXCompilerABI.cpp.o -c /Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [clang version 23.1.6]
+        ignore line: [Target: arm64-apple-darwin20.0.0]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin]
+        ignore line: [arm64-apple-darwin20.0: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
+        ignore line: [ (in-process)]
+        ignore line: [ "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/clang-23" -cc1 -triple arm64-apple-macosx15.5.0 -O2 -Wundef-prefix=TARGET_OS_ -Werror=undef-prefix -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf-no-reserve -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=15.5 -fdepfile-entry=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/SDKSettings.json -fcompatibility-qualified-id-block-type-checking -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.4a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -tune-cpu apple-m5 -debugger-tuning=lldb -fdebug-compilation-dir=/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/CMakeScratch/TryCompile-sorOn6 -target-linker-version 956.6 -v -fcoverage-compilation-dir=/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/CMakeScratch/TryCompile-sorOn6 -resource-dir /Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23 -dependency-file CMakeFiles/cmTC_5589f.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_5589f.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/include -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -stdlib=libc++ -internal-isystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/../include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -fdeprecated-macro -ferror-limit 19 -fvisibility-inlines-hidden -stack-protector 2 -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -vectorize-loops -vectorize-slp -fdwarf2-cfi-asm -o CMakeFiles/cmTC_5589f.dir/CMakeCXXCompilerABI.cpp.o -x c++ /Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [clang -cc1 version 23.1.6 based upon LLVM 23.1.6 default target arm64-apple-darwin25.5.0]
+        ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include"]
+        ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks"]
+        ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /Users/ibrahimefendic/miniforge3/envs/ann-openmp/include]
+        ignore line: [ /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/../include/c++/v1]
+        ignore line: [ /Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/include]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)]
+        ignore line: [End of search list.]
+        ignore line: [[2/2] : && /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang++ -ftree-vectorize -fPIC -fstack-protector-strong -O2 -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/include  -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -Wl -search_paths_first -Wl -headerpad_max_install_names -Wl -headerpad_max_install_names -Wl -dead_strip_dylibs -Wl -rpath /Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib -L/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib -v -Wl -v CMakeFiles/cmTC_5589f.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_5589f   && :]
+        ignore line: [clang version 23.1.6]
+        ignore line: [Target: arm64-apple-darwin20.0.0]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin]
+        link line: [ "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-ld" -demangle -lto_library /Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.5.0 15.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_5589f -L/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib -search_paths_first -headerpad_max_install_names -headerpad_max_install_names -dead_strip_dylibs -rpath /Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib -v CMakeFiles/cmTC_5589f.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/lib/darwin/libclang_rt.osx.a]
+          arg [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-ld] ==> ignore
+          arg [-demangle] ==> ignore
+          arg [-lto_library] ==> ignore, skip following value
+          arg [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/lib/libLTO.dylib] ==> skip value of -lto_library
+          arg [-dynamic] ==> ignore
+          arg [-arch] ==> ignore
+          arg [arm64] ==> ignore
+          arg [-platform_version] ==> ignore
+          arg [macos] ==> ignore
+          arg [15.5.0] ==> ignore
+          arg [15.5] ==> ignore
+          arg [-syslibroot] ==> ignore
+          arg [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk] ==> ignore
+          arg [-mllvm] ==> ignore
+          arg [-enable-linkonceodr-outlining] ==> ignore
+          arg [-o] ==> ignore, skip following value
+          arg [cmTC_5589f] ==> skip value of -o
+          arg [-L/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib] ==> dir [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib]
+          arg [-search_paths_first] ==> ignore
+          arg [-headerpad_max_install_names] ==> ignore
+          arg [-headerpad_max_install_names] ==> ignore
+          arg [-dead_strip_dylibs] ==> ignore
+          arg [-rpath] ==> ignore
+          arg [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib] ==> ignore
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_5589f.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lc++] ==> lib [c++]
+          arg [-lSystem] ==> lib [System]
+          arg [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/lib/darwin/libclang_rt.osx.a] ==> lib [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/lib/darwin/libclang_rt.osx.a]
+        ignore line: [@(#)PROGRAM:ld  PROJECT:ld64-956.6]
+        ignore line: [BUILD 09:52:09 Oct 29 2026]
+        ignore line: [configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em riscv32 (tvOS)]
+        ignore line: [Library search paths:]
+        ignore line: [	/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib]
+        ignore line: [	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib]
+        ignore line: [Framework search paths:]
+        ignore line: [	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/]
+        ignore line: []
+        ignore line: []
+        Library search paths: [;/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib]
+        Framework search paths: [;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/]
+        remove lib [System]
+        remove lib [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/lib/darwin/libclang_rt.osx.a]
+        collapse library dir [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib] ==> [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib]
+        collapse library dir [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib] ==> [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib]
+        collapse library dir [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib] ==> [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib]
+        collapse framework dir [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/] ==> [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks]
+        implicit libs: [c++]
+        implicit objs: []
+        implicit dirs: [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib]
+        implicit fwks: [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks]
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/FindOpenMP.cmake:335 (try_compile)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/FindOpenMP.cmake:643 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:13 (find_package)"
+    description: "Detecting CXX OpenMP compiler info"
+    directories:
+      source: "/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/CMakeScratch/TryCompile-66MYbl"
+      binary: "/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/CMakeScratch/TryCompile-66MYbl"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang-scan-deps"
+      CMAKE_CXX_FLAGS: "-ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/include"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/libc++.modules.json"
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib -L/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk"
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_CXX_fopenmplibomp"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/CMakeScratch/TryCompile-66MYbl'
+        
+        Run Build Command(s): /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/ninja -v cmTC_2f9c8
+        [1/2] /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang++   -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/include -fopenmp=libomp -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -MD -MT CMakeFiles/cmTC_2f9c8.dir/OpenMPTryFlag.cpp.o -MF CMakeFiles/cmTC_2f9c8.dir/OpenMPTryFlag.cpp.o.d -o CMakeFiles/cmTC_2f9c8.dir/OpenMPTryFlag.cpp.o -c /Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/CMakeScratch/TryCompile-66MYbl/OpenMPTryFlag.cpp
+        [2/2] : && /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang++ -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/include -fopenmp=libomp -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names -Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib -L/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib  -v -Wl,-v CMakeFiles/cmTC_2f9c8.dir/OpenMPTryFlag.cpp.o -o cmTC_2f9c8   && :
+        clang version 23.1.6
+        Target: arm64-apple-darwin20.0.0
+        Thread model: posix
+        InstalledDir: /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin
+         "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-ld" -demangle -lto_library /Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.5.0 15.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_2f9c8 -L/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib -search_paths_first -headerpad_max_install_names -headerpad_max_install_names -dead_strip_dylibs -rpath /Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib -v CMakeFiles/cmTC_2f9c8.dir/OpenMPTryFlag.cpp.o -lomp -L/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib -lc++ -lSystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/lib/darwin/libclang_rt.osx.a
+        @(#)PROGRAM:ld  PROJECT:ld64-956.6
+        BUILD 09:52:09 Oct 29 2026
+        configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em riscv32 (tvOS)
+        Library search paths:
+        	/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib
+        	/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib
+        	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib
+        Framework search paths:
+        	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/FindOpenMP.cmake:380 (message)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/FindOpenMP.cmake:643 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:13 (find_package)"
+    message: |
+      Parsed CXX OpenMP implicit link information from above output:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/CMakeScratch/TryCompile-66MYbl']
+        ignore line: []
+        ignore line: [Run Build Command(s): /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/ninja -v cmTC_2f9c8]
+        ignore line: [[1/2] /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang++   -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/include -fopenmp=libomp -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -MD -MT CMakeFiles/cmTC_2f9c8.dir/OpenMPTryFlag.cpp.o -MF CMakeFiles/cmTC_2f9c8.dir/OpenMPTryFlag.cpp.o.d -o CMakeFiles/cmTC_2f9c8.dir/OpenMPTryFlag.cpp.o -c /Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/CMakeScratch/TryCompile-66MYbl/OpenMPTryFlag.cpp]
+        ignore line: [[2/2] : && /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang++ -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/include -fopenmp=libomp -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -Wl -search_paths_first -Wl -headerpad_max_install_names -Wl -headerpad_max_install_names -Wl -dead_strip_dylibs -Wl -rpath /Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib -L/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib  -v -Wl -v CMakeFiles/cmTC_2f9c8.dir/OpenMPTryFlag.cpp.o -o cmTC_2f9c8   && :]
+        ignore line: [clang version 23.1.6]
+        ignore line: [Target: arm64-apple-darwin20.0.0]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin]
+        link line: [ "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-ld" -demangle -lto_library /Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.5.0 15.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_2f9c8 -L/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib -search_paths_first -headerpad_max_install_names -headerpad_max_install_names -dead_strip_dylibs -rpath /Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib -v CMakeFiles/cmTC_2f9c8.dir/OpenMPTryFlag.cpp.o -lomp -L/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib -lc++ -lSystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/lib/darwin/libclang_rt.osx.a]
+          arg [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-ld] ==> ignore
+          arg [-demangle] ==> ignore
+          arg [-lto_library] ==> ignore, skip following value
+          arg [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/lib/libLTO.dylib] ==> skip value of -lto_library
+          arg [-dynamic] ==> ignore
+          arg [-arch] ==> ignore
+          arg [arm64] ==> ignore
+          arg [-platform_version] ==> ignore
+          arg [macos] ==> ignore
+          arg [15.5.0] ==> ignore
+          arg [15.5] ==> ignore
+          arg [-syslibroot] ==> ignore
+          arg [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk] ==> ignore
+          arg [-mllvm] ==> ignore
+          arg [-enable-linkonceodr-outlining] ==> ignore
+          arg [-o] ==> ignore, skip following value
+          arg [cmTC_2f9c8] ==> skip value of -o
+          arg [-L/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib] ==> dir [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib]
+          arg [-search_paths_first] ==> ignore
+          arg [-headerpad_max_install_names] ==> ignore
+          arg [-headerpad_max_install_names] ==> ignore
+          arg [-dead_strip_dylibs] ==> ignore
+          arg [-rpath] ==> ignore
+          arg [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib] ==> ignore
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_2f9c8.dir/OpenMPTryFlag.cpp.o] ==> ignore
+          arg [-lomp] ==> lib [omp]
+          arg [-L/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib] ==> dir [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib]
+          arg [-lc++] ==> lib [c++]
+          arg [-lSystem] ==> lib [System]
+          arg [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/lib/darwin/libclang_rt.osx.a] ==> lib [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/lib/darwin/libclang_rt.osx.a]
+        Library search paths: [;/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib;/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib]
+        Framework search paths: [;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/]
+        remove lib [System]
+        remove lib [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/clang/23/lib/darwin/libclang_rt.osx.a]
+        collapse library dir [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib] ==> [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib]
+        collapse library dir [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib] ==> [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib]
+        collapse library dir [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib] ==> [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib]
+        collapse library dir [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib] ==> [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib]
+        collapse library dir [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib] ==> [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib]
+        collapse framework dir [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/] ==> [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks]
+        implicit libs: [omp;c++]
+        implicit objs: []
+        implicit dirs: [/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib]
+        implicit fwks: [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks]
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/FindOpenMP.cmake:398 (find_library)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/FindOpenMP.cmake:643 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:13 (find_package)"
+    mode: "library"
+    variable: "OpenMP_omp_LIBRARY"
+    description: "Path to the omp library for OpenMP"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "omp"
+    candidate_directories:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/"
+      - "/Users/ibrahimefendic/miniforge3/condabin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/Users/ibrahimefendic/.rbenv/shims/"
+      - "/Users/ibrahimefendic/.rbenv/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/Library/Apple/usr/bin/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/ibrahimefendic/.dotnet/tools/"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/"
+      - "/opt/homebrew/lib/"
+      - "/opt/homebrew/"
+      - "/usr/local/lib/"
+      - "/usr/local/"
+      - "/usr/lib/"
+      - "/usr/"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/"
+      - "/opt/"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/"
+      - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/"
+      - "/Library/Frameworks/"
+      - "/System/Library/Frameworks/"
+    found: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/libomp.dylib"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+      ENV{PATH}:
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin"
+        - "/Users/ibrahimefendic/miniforge3/condabin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/ibrahimefendic/.rbenv/shims"
+        - "/Users/ibrahimefendic/.rbenv/bin"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Users/ibrahimefendic/Library/Application Support/JetBrains/Toolbox/scripts"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Network/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/FindOpenMP.cmake:577 (try_compile)"
+      - "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/share/cmake-4.5/Modules/FindOpenMP.cmake:717 (_OPENMP_GET_SPEC_DATE)"
+      - "CMakeLists.txt:13 (find_package)"
+    description: "Detecting CXX OpenMP version"
+    directories:
+      source: "/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/CMakeScratch/TryCompile-VwLkgh"
+      binary: "/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/CMakeScratch/TryCompile-VwLkgh"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang-scan-deps"
+      CMAKE_CXX_FLAGS: "-ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/include"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: "/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib/libc++.modules.json"
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib -L/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk"
+    buildResult:
+      variable: "OpenMP_SPECTEST_CXX_"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/CMakeScratch/TryCompile-VwLkgh'
+        
+        Run Build Command(s): /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/ninja -v cmTC_f788a
+        [1/2] /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang++   -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/include -fopenmp=libomp -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -MD -MT CMakeFiles/cmTC_f788a.dir/OpenMPCheckVersion.cpp.o -MF CMakeFiles/cmTC_f788a.dir/OpenMPCheckVersion.cpp.o.d -o CMakeFiles/cmTC_f788a.dir/OpenMPCheckVersion.cpp.o -c /Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/CMakeScratch/TryCompile-VwLkgh/OpenMPCheckVersion.cpp
+        [2/2] : && /Users/ibrahimefendic/miniforge3/envs/ann-openmp/bin/arm64-apple-darwin20.0.0-clang++ -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /Users/ibrahimefendic/miniforge3/envs/ann-openmp/include -fopenmp=libomp -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names -Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib -L/Users/ibrahimefendic/miniforge3/envs/ann-openmp/lib CMakeFiles/cmTC_f788a.dir/OpenMPCheckVersion.cpp.o -o cmTC_f788a   && :
+        
+      exitCode: 0
+...

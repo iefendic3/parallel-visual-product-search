@@ -109,6 +109,21 @@ class BenchmarkCliTest(unittest.TestCase):
         self.assertEqual(ann['warmup_checksum'], exact['warmup_checksum'])
         self.assertEqual(ann['warmup_checksum'], repeated['warmup_checksum'])
 
+    def test_backend_option_and_parallel_warmup(self):
+        serial = self.metrics(backend='serial', nprobe=3, warmup=11)
+        self.assertEqual(serial['backend'], 'serial')
+        self.assertEqual(serial['max_threads'], '1')
+        invalid = self.bench(backend='invalid')
+        self.assertNotEqual(invalid.returncode, 0)
+        parallel = self.bench(backend='openmp', nprobe=3, warmup=11)
+        if parallel.returncode:
+            self.assertIn('OpenMP backend unavailable', parallel.stderr)
+        else:
+            metrics = dict(line.split('=', 1) for line in parallel.stdout.splitlines())
+            self.assertEqual(metrics['backend'], 'openmp')
+            self.assertGreaterEqual(int(metrics['max_threads']), 1)
+            self.assertEqual(metrics['warmup_checksum'], serial['warmup_checksum'])
+
     def test_zero_warmup_and_topk_larger_than_database(self):
         metrics = self.metrics(warmup=0, topk=100, nprobe=3)
         self.assert_valid_measurements(metrics)

@@ -1,0 +1,19 @@
+Start testing: Dec 07 18:51 CET
+----------------------------------------------------------
+1/1 Testing: sequential_ivf_flat
+1/1 Test: sequential_ivf_flat
+Command: "/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/ann_tests"
+Directory: /Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp
+"sequential_ivf_flat" start time: Dec 07 18:51 CET
+Output:
+----------------------------------------------------------
+All IVF-Flat tests passed
+<end of output>
+Test time =   0.53 sec
+----------------------------------------------------------
+Test Passed.
+"sequential_ivf_flat" end time: Dec 07 18:51 CET
+"sequential_ivf_flat" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 07 18:51 CET

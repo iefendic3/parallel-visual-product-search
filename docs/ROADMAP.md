@@ -21,10 +21,10 @@
 
 ## Milestone 3 — parallel CPU (OpenMP)
 
-- [ ] Parallel candidate distance calculations with local top-k and merge
-- [ ] Optional parallel K-means assignments/centroid update
-- [ ] Separate parallel final index assignment and list population
-- [ ] Compare accuracy, build time, and latency using identical indexes
+- [x] Parallel candidate distance calculations with local top-k and merge
+- [x] Parallel K-means distance/assignment work, with ordered centroid updates
+- [x] Parallel final index assignment, with ordered list population
+- [ ] Measure accuracy, build time, and latency on representative data and hardware
 
 ## Milestone 4 — parallel GPU (CUDA)
 

@@ -63,6 +63,17 @@ double positive_seconds(const Args& args, const std::string& key, double fallbac
     return seconds;
 }
 
+ann::Backend backend_option(const Args& args) {
+    const auto it = args.find("backend");
+    const auto value = it == args.end() ? "serial" : it->second;
+    if (value == "serial") return ann::Backend::serial;
+    if (value == "openmp") {
+        if (!ann::openmp_available()) throw std::runtime_error("OpenMP backend unavailable: rebuild with OpenMP enabled");
+        return ann::Backend::openmp;
+    }
+    throw std::runtime_error("--backend must be serial or openmp");
+}
+
 // Fixed-cost consumption of the result size and both ends of the ranked result.
 // Printing the rolling checksum makes the search outputs observable at -O2.
 // memcpy reads float bits without aliasing violations; unsigned overflow is defined.
@@ -139,7 +150,7 @@ BenchResult measure_searches(const std::vector<std::vector<float>>& queries, Sea
 
 void benchmark(const Args& args) {
     const std::unordered_set<std::string> allowed{
-        "index", "queries", "mode", "topk", "nprobe", "min-duration", "warmup"};
+        "index", "queries", "mode", "topk", "nprobe", "min-duration", "warmup", "backend"};
     for (const auto& arg : args) {
         if (!allowed.count(arg.first)) throw std::runtime_error("Unknown bench option: --" + arg.first);
         if ((arg.first == "topk" || arg.first == "nprobe" || arg.first == "warmup") &&
@@ -147,6 +158,7 @@ void benchmark(const Args& args) {
             throw std::runtime_error("Invalid integer for --" + arg.first);
     }
     const auto mode_it = args.find("mode");
+    const auto backend = backend_option(args);
     const std::string mode = mode_it == args.end() ? "ann" : mode_it->second;
     if (mode != "ann" && mode != "exact") throw std::runtime_error("--mode must be ann or exact");
     const auto k = natural(args, "topk", 10);
@@ -173,14 +185,16 @@ void benchmark(const Args& args) {
 
     // Dispatch outside the hot loop. Only the chosen algorithm runs, including warmup.
     const auto result = mode == "ann"
-        ? measure_searches(queries, [&](const auto& q) { return index.search(q, k, nprobe); }, min_duration, warmup)
-        : measure_searches(queries, [&](const auto& q) { return ann::exact_topk(index.dataset(), q, k); }, min_duration, warmup);
+        ? measure_searches(queries, [&](const auto& q) { return index.search(q, k, nprobe, backend); }, min_duration, warmup)
+        : measure_searches(queries, [&](const auto& q) { return ann::exact_topk(index.dataset(), q, k, backend); }, min_duration, warmup);
     const auto middle = result.latencies.size() / 2;
     const auto median = result.latencies.size() % 2
         ? result.latencies[middle]
         : (result.latencies[middle - 1] + result.latencies[middle]) * 0.5;
     const auto p95_rank = static_cast<std::size_t>(std::ceil(0.95 * result.latencies.size()));
     std::cout << "mode=" << mode << '\n'
+              << "backend=" << (backend == ann::Backend::openmp ? "openmp" : "serial") << '\n'
+              << "max_threads=" << (backend == ann::Backend::openmp ? ann::openmp_max_threads() : 1) << '\n'
               << "index=" << index_path << '\n'
               << "queries=" << queries_path << '\n'
               << "index_vectors=" << index.dataset().size() << '\n'
@@ -209,11 +223,12 @@ void benchmark(const Args& args) {
 }
 
 void usage() {
-    std::cout << "P24 sequential IVF-Flat ANN (squared L2)\n"
+    std::cout << "P24 IVF-Flat ANN (squared L2; optional OpenMP)\n"
               << "  ann_cli build --input vectors.csv --output index.ivf --clusters 4 [--iterations 20] [--train-size 20000] [--seed 42]\n"
               << "  ann_cli search --index index.ivf --query 0.1,0.2 --topk 3 --nprobe 2\n"
               << "  ann_cli evaluate --index index.ivf --queries queries.csv --topk 3 --nprobe 2 [--limit 100]\n"
               << "  ann_cli bench --index index.ivf --queries queries.csv [--mode ann|exact] [--topk 10] [--nprobe 1] [--min-duration 10] [--warmup 100]\n"
+              << "All commands accept [--backend serial|openmp] (default serial); set OMP_NUM_THREADS for OpenMP.\n"
               << "CSV: one ID followed by numeric coordinates per row; no header.\n";
 }
 
@@ -247,6 +262,7 @@ int main(int argc, char** argv) {
             options.iterations = natural(args, "iterations", 20);
             options.train_size = natural(args, "train-size", 20000, true);
             options.seed = natural(args, "seed", 42, true);
+            options.backend = backend_option(args);
             const auto start = Clock::now();
             auto index = ann::IvfFlatIndex::build(std::move(data), options);
             const double seconds = std::chrono::duration<double>(Clock::now() - start).count();
@@ -254,22 +270,26 @@ int main(int argc, char** argv) {
             std::cerr << "Built IVF-Flat index: vectors=" << index.dataset().size()
                       << " dimensions=" << index.dataset().dimensions
                       << " clusters=" << index.clusters()
+                      << " backend=" << (options.backend == ann::Backend::openmp ? "openmp" : "serial")
+                      << " max_threads=" << (options.backend == ann::Backend::openmp ? ann::openmp_max_threads() : 1)
                       << " train_seconds=" << seconds << '\n';
             return 0;
         }
         if (command == "search") {
+            const auto backend = backend_option(args);
             auto index = ann::IvfFlatIndex::load(required(args, "index"));
             auto query = ann::parse_vector(required(args, "query"));
             const auto k = natural(args, "topk", 10);
             const auto nprobe = natural(args, "nprobe", 1);
             const auto start = Clock::now();
-            auto result = index.search(query, k, nprobe);
+            auto result = index.search(query, k, nprobe, backend);
             const double microseconds = std::chrono::duration<double, std::micro>(Clock::now() - start).count();
             print_neighbors(index.dataset(), result);
             std::cerr << "search_us=" << microseconds << " results=" << result.size() << '\n';
             return 0;
         }
         if (command == "evaluate") {
+            const auto backend = backend_option(args);
             auto index = ann::IvfFlatIndex::load(required(args, "index"));
             auto queries = ann::read_csv(required(args, "queries"));
             if (queries.dimensions != index.dataset().dimensions)
@@ -283,10 +303,10 @@ int main(int argc, char** argv) {
             for (std::size_t i = 0; i < limit; ++i) {
                 std::vector<float> query(queries.row(i), queries.row(i) + queries.dimensions);
                 auto start = Clock::now();
-                const auto approximate = index.search(query, k, nprobe);
+                const auto approximate = index.search(query, k, nprobe, backend);
                 ann_us += std::chrono::duration<double, std::micro>(Clock::now() - start).count();
                 start = Clock::now();
-                const auto exact = ann::exact_topk(index.dataset(), query, k);
+                const auto exact = ann::exact_topk(index.dataset(), query, k, backend);
                 exact_us += std::chrono::duration<double, std::micro>(Clock::now() - start).count();
                 recall += ann::recall_at_k(approximate, exact, k);
             }

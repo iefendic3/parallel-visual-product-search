@@ -1,0 +1,6 @@
+/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/ann_core.dir
+/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/ann_cli.dir
+/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/ann_tests.dir
+/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/test.dir
+/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/edit_cache.dir
+/Users/ibrahimefendic/Documents/private/Projects/parallel-visual-product-search/build-openmp/CMakeFiles/rebuild_cache.dir

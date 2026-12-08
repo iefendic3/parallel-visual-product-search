@@ -52,8 +52,8 @@ Try an external image too (replace the filename):
 
 ```bash
 python scripts/search_image.py \
-  --image ~/Downloads/test-product.jpg \
-  --index build/abo.ivf --manifest data/abo/manifest.csv \
+  --image ~/Downloads/test-product.png \
+  --index build/abo-full.ivf --manifest data/abo/manifest-full.csv \
   --topk 5 --nprobe 4 --deduplicate-products
 ```
 

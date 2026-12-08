@@ -1,0 +1,7 @@
+# ninja log v7
+2	903	1796665871243400259	CMakeFiles/ann_tests.dir/tests/test_ann.cpp.o	b17db75f6a6e46b7
+2	954	1796665871243153550	CMakeFiles/ann_cli.dir/src/main.cpp.o	1b5b4e94b3148cb7
+1	1343	1796665871242706258	CMakeFiles/ann_core.dir/src/ivf_flat.cpp.o	186039cc71b06a74
+1343	2156	1796665872584907425	libann_core.a	18afe3d4eef4d322
+2156	2254	1796665873397095941	ann_cli	2f333ce897932fca
+2156	2254	1796665873397440192	ann_tests	3bef78fe3dedf7b0

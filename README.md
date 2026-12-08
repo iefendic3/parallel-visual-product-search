@@ -2,13 +2,13 @@
 
 University project for **Paralelni računarski sistemi**: find visually similar products using a **custom approximate nearest-neighbor (ANN) search engine**. The eventual application will use product images and metadata from the **Amazon Berkeley Objects (ABO)** dataset.
 
-## Current milestone: sequential engine and local image pipeline
+## Current milestone: CPU search and local image pipeline
 
-This repository currently contains a **working, dependency-free C++17 IVF-Flat reference implementation**:
+This repository contains a **C++17 IVF-Flat engine** with a serial reference and an optional OpenMP CPU backend:
 
 - Squared Euclidean (L2) distance between float vectors.
 - Exact brute-force top-k search as a correctness baseline.
-- K-means++ initialization + sequential Lloyd iterations to train centroids.
+- K-means++ initialization + Lloyd iterations to train centroids; OpenMP can parallelize independent assignments.
 - IVF-Flat index construction by assigning **all** database vectors to their nearest centroid.
 - Approximate top-k search by selecting the `nprobe` nearest centroids and scanning the corresponding inverted lists.
 - A fixed, versioned binary index format so training isn't repeated on each query.
@@ -17,11 +17,11 @@ This repository currently contains a **working, dependency-free C++17 IVF-Flat r
 
 A local ABO pipeline prepares product/image metadata, generates normalized OpenCLIP embeddings in resumable batches, and searches using an external image.
 
-**Not implemented yet:** application UI, OpenMP, and CUDA. The supplied example vectors are synthetic placeholders, **not** actual image embeddings. All timings are machine-dependent; no speedup claim is made.
+**Not implemented yet:** application UI and CUDA. The supplied example vectors are synthetic placeholders, **not** actual image embeddings. All timings are machine-dependent; no speedup claim is made.
 
 ## Build and test
 
-The C++ engine requires a C++17 compiler, with optional CMake 3.16+. It has no third-party dependencies. The image pipeline separately requires Python 3.10+ and [requirements-embeddings.txt](requirements-embeddings.txt).
+The serial C++ engine requires a C++17 compiler, with optional CMake 3.16+. The OpenMP backend additionally needs a compiler and runtime with OpenMP support. The image pipeline separately requires Python 3.10+ and [requirements-embeddings.txt](requirements-embeddings.txt).
 
 ```bash
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
@@ -38,6 +38,33 @@ clang++ -std=c++17 -O2 -Iinclude src/ivf_flat.cpp tests/test_ann.cpp -o build/an
 ./build/ann_tests
 python3 -m unittest discover -s tests -p 'test_*.py' -v
 ```
+
+### OpenMP CPU backend
+
+Build separately to preserve the serial build (install an OpenMP runtime first; on macOS with Homebrew, `brew install cmake libomp`):
+
+```bash
+cmake -S . -B build-openmp -DCMAKE_BUILD_TYPE=Release \
+  -DANN_ENABLE_OPENMP=ON -DCMAKE_PREFIX_PATH="$(brew --prefix libomp)"
+cmake --build build-openmp --parallel
+OMP_NUM_THREADS=4 OMP_DYNAMIC=FALSE ctest --test-dir build-openmp --output-on-failure
+```
+
+On Linux or Windows, omit `CMAKE_PREFIX_PATH` when the compiler's OpenMP runtime is already discoverable. A build with `ANN_ENABLE_OPENMP=ON` fails at configuration if OpenMP is missing. The serial backend is the default even in an OpenMP build; select `--backend openmp` for `build`, `search`, `evaluate`, or `bench`. Set `OMP_NUM_THREADS` to choose the maximum worker count and `OMP_DYNAMIC=FALSE` for controlled experiments.
+
+```bash
+OMP_NUM_THREADS=4 OMP_DYNAMIC=FALSE ./build-openmp/ann_cli build \
+  --input data/abo/vectors-full.csv --output build/abo-parallel.ivf \
+  --clusters 128 --iterations 20 --train-size 20000 --seed 42 --backend openmp
+
+OMP_NUM_THREADS=4 OMP_DYNAMIC=FALSE ./build-openmp/ann_cli bench \
+  --index build/abo-full.ivf --queries build/abo-queries.csv --mode ann \
+  --topk 10 --nprobe 8 --min-duration 10 --warmup 100 --backend openmp
+```
+
+Build reports `train_seconds` for in-memory construction, excluding CSV loading and index saving; compare it against a serial build using identical input and options. Search benchmarks report `backend` and `max_threads`, the OpenMP runtime's configured upper bound (actual teams can be smaller). Compare search modes against `--backend serial` on the **same saved index and queries**. Repeat trials and report speedup as serial time divided by parallel time; do not confuse it with the exact/ANN ratio in `evaluate`.
+
+Index training parallelizes independent distance calculations but retains serial, ordered centroid accumulation and list population. For the same input and build options, this preserves the serial index's ordering and arithmetic. Search partitions candidate ranges, including within a single inverted list, and merges thread-local top-k results using row-index tie breaking. OpenMP search uses SIMD reduction inside each distance, so floating-point rounding can differ from serial and near-tied rankings may change; check results and recall on the actual workload. Thread startup and merging can outweigh benefits for small inputs. The index format is shared by both backends.
 
 ## Search local ABO images
 

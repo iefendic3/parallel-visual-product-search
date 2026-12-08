@@ -10,6 +10,9 @@
 #include <sstream>
 #include <stdexcept>
 #include <unordered_set>
+#ifdef _OPENMP
+#include <omp.h>
+#endif
 
 namespace ann {
 namespace {
@@ -70,6 +73,50 @@ private:
     std::priority_queue<Neighbor, std::vector<Neighbor>, BetterComparator> heap_;
 };
 
+void require_backend(Backend backend) {
+    if (backend == Backend::openmp && !openmp_available())
+        throw std::runtime_error("OpenMP backend unavailable: rebuild with OpenMP enabled");
+}
+
+// SIMD changes the floating-point reduction order; serial remains the reference.
+float squared_l2_simd(const float* a, const float* b, std::size_t dimensions) {
+    float d2 = 0.f;
+#ifdef _OPENMP
+#pragma omp simd reduction(+:d2)
+#endif
+    for (std::size_t i = 0; i < dimensions; ++i) {
+        const float delta = a[i] - b[i];
+        d2 += delta * delta;
+    }
+    return d2;
+}
+
+// Chunks let even one long or unbalanced inverted list use all workers.
+template <typename Scan>
+std::vector<Neighbor> parallel_topk(std::size_t count, std::size_t k, Scan scan) {
+    constexpr std::size_t chunk_size = 256;
+    std::vector<TopK> local;
+    local.reserve(static_cast<std::size_t>(openmp_max_threads()));
+    for (int i = 0; i < openmp_max_threads(); ++i) local.emplace_back(k);
+    const std::size_t chunks = count / chunk_size + (count % chunk_size != 0);
+#ifdef _OPENMP
+#pragma omp parallel for schedule(static)
+#endif
+    for (std::size_t chunk = 0; chunk < chunks; ++chunk) {
+#ifdef _OPENMP
+        const int worker = omp_get_thread_num();
+#else
+        const int worker = 0;
+#endif
+        const std::size_t begin = chunk * chunk_size;
+        scan(begin, begin + std::min(chunk_size, count - begin), local[static_cast<std::size_t>(worker)]);
+    }
+    TopK merged(k);
+    for (auto& top : local)
+        for (const auto& neighbor : top.finish()) merged.add(neighbor);
+    return merged.finish();
+}
+
 std::size_t nearest_centroid(const float* vector, const std::vector<float>& centroids,
                              std::size_t nlist, std::size_t dims, float* best_d2 = nullptr) {
     float smallest = std::numeric_limits<float>::infinity();
@@ -108,6 +155,22 @@ void read_floats(std::ifstream& file, std::vector<float>& v) {
 }
 
 } // namespace
+
+bool openmp_available() {
+#ifdef _OPENMP
+    return true;
+#else
+    return false;
+#endif
+}
+
+int openmp_max_threads() {
+#ifdef _OPENMP
+    return omp_get_max_threads();
+#else
+    return 1;
+#endif
+}
 
 void Dataset::validate() const {
     if (dimensions == 0 || ids.empty()) throw std::runtime_error("Dataset must have at least one row and dimension");
@@ -155,6 +218,9 @@ Dataset read_csv(const std::string& filename) {
     return out;
 }
 
+// Professor's notes: measure and parallelize index construction; parallelize
+// outer vector loops and use SIMD for independent distance calculations.
+
 float squared_l2(const float* a, const float* b, std::size_t dimensions) {
     float d2 = 0.f;
     for (std::size_t i = 0; i < dimensions; ++i) {
@@ -164,7 +230,7 @@ float squared_l2(const float* a, const float* b, std::size_t dimensions) {
     return d2;
 }
 
-std::vector<Neighbor> exact_topk(const Dataset& dataset, const std::vector<float>& query, std::size_t k) {
+std::vector<Neighbor> exact_topk(const Dataset& dataset, const std::vector<float>& query, std::size_t k, Backend backend) {
     // Data are validated at load/build time. Do not rescan every vector on every query:
     // that would artificially double the exact baseline's memory traffic.
     if (dataset.dimensions == 0 || dataset.size() == 0 ||
@@ -173,6 +239,13 @@ std::vector<Neighbor> exact_topk(const Dataset& dataset, const std::vector<float
         throw std::runtime_error("Invalid dataset storage");
     if (query.size() != dataset.dimensions) throw std::runtime_error("Query dimensionality mismatch");
     if (k == 0) throw std::runtime_error("topk must be positive");
+    require_backend(backend);
+    if (backend == Backend::openmp) {
+        return parallel_topk(dataset.size(), k, [&](std::size_t begin, std::size_t end, TopK& local) {
+            for (std::size_t i = begin; i < end; ++i)
+                local.add({static_cast<std::uint32_t>(i), squared_l2_simd(query.data(), dataset.row(i), dataset.dimensions)});
+        });
+    }
     TopK top(k);
     for (std::size_t i = 0; i < dataset.size(); ++i)
         top.add({static_cast<std::uint32_t>(i), squared_l2(query.data(), dataset.row(i), dataset.dimensions)});
@@ -191,6 +264,7 @@ float recall_at_k(const std::vector<Neighbor>& retrieved, const std::vector<Neig
 
 IvfFlatIndex IvfFlatIndex::build(Dataset dataset, const BuildOptions& options) {
     dataset.validate();
+    require_backend(options.backend);
     if (options.clusters == 0 || options.clusters > dataset.size())
         throw std::runtime_error("clusters must be between 1 and dataset size");
     if (options.iterations == 0) throw std::runtime_error("iterations must be positive");
@@ -216,11 +290,15 @@ IvfFlatIndex IvfFlatIndex::build(Dataset dataset, const BuildOptions& options) {
     std::vector<double> min_d2(sample_size, std::numeric_limits<double>::infinity());
     for (std::size_t c = 1; c < nlist; ++c) {
         double total = 0.0;
+#ifdef _OPENMP
+#pragma omp parallel for schedule(static) if(options.backend == Backend::openmp)
+#endif
         for (std::size_t i = 0; i < sample_size; ++i) {
             const auto d = squared_l2(dataset.row(training[i]), centroids.data() + (c - 1) * dims, dims);
             min_d2[i] = std::min(min_d2[i], static_cast<double>(d));
-            total += min_d2[i];
         }
+        // Fixed summation order keeps the seed and trained index reproducible.
+        for (double d : min_d2) total += d;
         if (total <= 0.0) {
             set_center(c, choose_sample(rng));
         } else {
@@ -237,12 +315,20 @@ IvfFlatIndex IvfFlatIndex::build(Dataset dataset, const BuildOptions& options) {
     }
 
     std::vector<std::size_t> assignments(sample_size, nlist);
+    std::vector<std::size_t> next_assignments(sample_size);
     for (std::size_t iteration = 0; iteration < options.iterations; ++iteration) {
         bool any_changed = false;
         std::vector<double> sums(nlist * dims, 0.0);
         std::vector<std::size_t> counts(nlist, 0);
+        // Distance calculations are independent; the serial reduction preserves
+        // the reference's accumulation order and empty-cluster behavior.
+#ifdef _OPENMP
+#pragma omp parallel for schedule(static) if(options.backend == Backend::openmp)
+#endif
+        for (std::size_t i = 0; i < sample_size; ++i)
+            next_assignments[i] = nearest_centroid(dataset.row(training[i]), centroids, nlist, dims);
         for (std::size_t i = 0; i < sample_size; ++i) {
-            const auto c = nearest_centroid(dataset.row(training[i]), centroids, nlist, dims);
+            const auto c = next_assignments[i];
             if (c != assignments[i]) any_changed = true;
             assignments[i] = c;
             ++counts[c];
@@ -266,17 +352,24 @@ IvfFlatIndex IvfFlatIndex::build(Dataset dataset, const BuildOptions& options) {
     index.centroids_ = std::move(centroids);
     index.lists_.resize(nlist);
     // Final assignment indexes the entire dataset, even if k-means was trained on a subset.
+    std::vector<std::size_t> final_assignments(index.dataset_.size());
+#ifdef _OPENMP
+#pragma omp parallel for schedule(static) if(options.backend == Backend::openmp)
+#endif
+    for (std::size_t i = 0; i < index.dataset_.size(); ++i)
+        final_assignments[i] = nearest_centroid(index.dataset_.row(i), index.centroids_, nlist, dims);
     for (std::size_t i = 0; i < index.dataset_.size(); ++i) {
-        const auto c = nearest_centroid(index.dataset_.row(i), index.centroids_, nlist, dims);
+        const auto c = final_assignments[i];
         index.lists_[c].push_back(static_cast<std::uint32_t>(i));
     }
     return index;
 }
 
-std::vector<Neighbor> IvfFlatIndex::search(const std::vector<float>& query, std::size_t k, std::size_t nprobe) const {
+std::vector<Neighbor> IvfFlatIndex::search(const std::vector<float>& query, std::size_t k, std::size_t nprobe, Backend backend) const {
     if (query.size() != dataset_.dimensions) throw std::runtime_error("Query dimensionality mismatch");
     if (k == 0) throw std::runtime_error("topk must be positive");
     if (nprobe == 0 || nprobe > lists_.size()) throw std::runtime_error("nprobe must be in [1, nlist]");
+    require_backend(backend);
 
     std::vector<std::pair<float, std::size_t>> by_centroid;
     by_centroid.reserve(lists_.size());
@@ -285,6 +378,24 @@ std::vector<Neighbor> IvfFlatIndex::search(const std::vector<float>& query, std:
                                              dataset_.dimensions), c);
     std::partial_sort(by_centroid.begin(), by_centroid.begin() + static_cast<std::ptrdiff_t>(nprobe),
                       by_centroid.end());
+
+    if (backend == Backend::openmp) {
+        std::vector<std::size_t> offsets(nprobe + 1, 0);
+        for (std::size_t p = 0; p < nprobe; ++p)
+            offsets[p + 1] = offsets[p] + lists_[by_centroid[p].second].size();
+        return parallel_topk(offsets.back(), k, [&](std::size_t begin, std::size_t end, TopK& local) {
+            auto probe = static_cast<std::size_t>(std::upper_bound(offsets.begin(), offsets.end(), begin) - offsets.begin() - 1);
+            while (begin < end) {
+                const auto& list = lists_[by_centroid[probe].second];
+                const auto stop = std::min(end, offsets[probe + 1]);
+                for (; begin < stop; ++begin) {
+                    const auto row = list[begin - offsets[probe]];
+                    local.add({row, squared_l2_simd(query.data(), dataset_.row(row), dataset_.dimensions)});
+                }
+                ++probe;
+            }
+        });
+    }
 
     TopK top(k);
     for (std::size_t probe = 0; probe < nprobe; ++probe) {
