@@ -71,11 +71,14 @@ static void test_parallel() {
         std::ifstream baseline(base_path, std::ios::binary), candidate(parallel_path, std::ios::binary);
         assert(std::vector<char>(std::istreambuf_iterator<char>(baseline), {}) ==
                std::vector<char>(std::istreambuf_iterator<char>(candidate), {}));
-        for (std::size_t k : {std::size_t{1}, std::size_t{10}, std::size_t{1200}}) {
-            compare(ann::exact_topk(data, query, k), ann::exact_topk(data, query, k, ann::Backend::openmp));
-            for (std::size_t nprobe : {std::size_t{1}, std::size_t{3}, std::size_t{7}})
-                compare(serial_index.search(query, k, nprobe),
-                        serial_index.search(query, k, nprobe, ann::Backend::openmp));
+        for (const auto& scan : {ann::ScanOptions{}, ann::ScanOptions{ann::ScanSchedule::dynamic, 64, 2},
+                                 ann::ScanOptions{ann::ScanSchedule::guided, 37, 3}}) {
+            for (std::size_t k : {std::size_t{1}, std::size_t{10}, std::size_t{1200}}) {
+                compare(ann::exact_topk(data, query, k), ann::exact_topk(data, query, k, ann::Backend::openmp, scan));
+                for (std::size_t nprobe : {std::size_t{1}, std::size_t{3}, std::size_t{7}})
+                    compare(serial_index.search(query, k, nprobe),
+                            serial_index.search(query, k, nprobe, ann::Backend::openmp, scan));
+            }
         }
     }
     // Duplicate centroids create empty lists; scanning across their offsets must

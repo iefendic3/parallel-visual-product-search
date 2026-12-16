@@ -45,7 +45,8 @@ std::size_t natural(const Args& args, const std::string& key, std::size_t fallba
     unsigned long long number = 0;
     try { number = std::stoull(it->second, &parsed); }
     catch (...) { throw std::runtime_error("Invalid integer for --" + key); }
-    if (parsed != it->second.size() || it->second.empty() || it->second[0] == '-' ||
+    if (parsed != it->second.size() || it->second.empty() ||
+        it->second.find_first_not_of("0123456789") != std::string::npos ||
         (!allow_zero && number == 0) || number > std::numeric_limits<std::size_t>::max())
         throw std::runtime_error("Invalid integer for --" + key);
     return static_cast<std::size_t>(number);
@@ -72,6 +73,41 @@ ann::Backend backend_option(const Args& args) {
         return ann::Backend::openmp;
     }
     throw std::runtime_error("--backend must be serial or openmp");
+}
+
+bool has_scan_options(const Args& args) {
+    return args.count("schedule") || args.count("candidate-chunk") || args.count("schedule-chunk");
+}
+
+ann::ScanOptions scan_options(const Args& args, ann::Backend backend) {
+    ann::ScanOptions options;
+    if (!has_scan_options(args)) return options;
+    if (backend != ann::Backend::openmp)
+        throw std::runtime_error("Scan scheduling options require --backend openmp");
+
+    const auto entry = args.find("schedule");
+    const auto name = entry == args.end() ? "static" : entry->second;
+    if (name == "dynamic") options.schedule = ann::ScanSchedule::dynamic;
+    else if (name == "guided") options.schedule = ann::ScanSchedule::guided;
+    else if (name != "static") throw std::runtime_error("--schedule must be static, dynamic or guided");
+
+    if (name == "static" && args.count("schedule-chunk"))
+        throw std::runtime_error("--schedule-chunk applies to dynamic and guided schedules");
+    options.candidate_chunk = natural(args, "candidate-chunk", options.candidate_chunk);
+    const auto chunk = natural(args, "schedule-chunk", options.schedule_chunk);
+    if (chunk > static_cast<std::size_t>(std::numeric_limits<int>::max()))
+        throw std::runtime_error("--schedule-chunk is too large");
+    options.schedule_chunk = static_cast<int>(chunk);
+    return options;
+}
+
+const char* schedule_name(ann::ScanSchedule schedule) {
+    switch (schedule) {
+    case ann::ScanSchedule::static_: return "static";
+    case ann::ScanSchedule::dynamic: return "dynamic";
+    case ann::ScanSchedule::guided: return "guided";
+    }
+    throw std::runtime_error("Unknown scan schedule");
 }
 
 // Fixed-cost consumption of the result size and both ends of the ranked result.
@@ -150,15 +186,14 @@ BenchResult measure_searches(const std::vector<std::vector<float>>& queries, Sea
 
 void benchmark(const Args& args) {
     const std::unordered_set<std::string> allowed{
-        "index", "queries", "mode", "topk", "nprobe", "min-duration", "warmup", "backend"};
+        "index", "queries", "mode", "topk", "nprobe", "min-duration", "warmup", "backend",
+        "schedule", "candidate-chunk", "schedule-chunk"};
     for (const auto& arg : args) {
         if (!allowed.count(arg.first)) throw std::runtime_error("Unknown bench option: --" + arg.first);
-        if ((arg.first == "topk" || arg.first == "nprobe" || arg.first == "warmup") &&
-            (arg.second.empty() || arg.second.find_first_not_of("0123456789") != std::string::npos))
-            throw std::runtime_error("Invalid integer for --" + arg.first);
     }
     const auto mode_it = args.find("mode");
     const auto backend = backend_option(args);
+    const auto scan = scan_options(args, backend);
     const std::string mode = mode_it == args.end() ? "ann" : mode_it->second;
     if (mode != "ann" && mode != "exact") throw std::runtime_error("--mode must be ann or exact");
     const auto k = natural(args, "topk", 10);
@@ -185,8 +220,8 @@ void benchmark(const Args& args) {
 
     // Dispatch outside the hot loop. Only the chosen algorithm runs, including warmup.
     const auto result = mode == "ann"
-        ? measure_searches(queries, [&](const auto& q) { return index.search(q, k, nprobe, backend); }, min_duration, warmup)
-        : measure_searches(queries, [&](const auto& q) { return ann::exact_topk(index.dataset(), q, k, backend); }, min_duration, warmup);
+        ? measure_searches(queries, [&](const auto& q) { return index.search(q, k, nprobe, backend, scan); }, min_duration, warmup)
+        : measure_searches(queries, [&](const auto& q) { return ann::exact_topk(index.dataset(), q, k, backend, scan); }, min_duration, warmup);
     const auto middle = result.latencies.size() / 2;
     const auto median = result.latencies.size() % 2
         ? result.latencies[middle]
@@ -195,6 +230,10 @@ void benchmark(const Args& args) {
     std::cout << "mode=" << mode << '\n'
               << "backend=" << (backend == ann::Backend::openmp ? "openmp" : "serial") << '\n'
               << "max_threads=" << (backend == ann::Backend::openmp ? ann::openmp_max_threads() : 1) << '\n'
+              << "schedule=" << (backend == ann::Backend::openmp ? schedule_name(scan.schedule) : "not_applicable") << '\n'
+              << "candidate_chunk=" << (backend == ann::Backend::openmp ? std::to_string(scan.candidate_chunk) : "not_applicable") << '\n'
+              << "schedule_chunk=" << (backend == ann::Backend::openmp && scan.schedule != ann::ScanSchedule::static_
+                  ? std::to_string(scan.schedule_chunk) : "not_applicable") << '\n'
               << "index=" << index_path << '\n'
               << "queries=" << queries_path << '\n'
               << "index_vectors=" << index.dataset().size() << '\n'
@@ -229,6 +268,8 @@ void usage() {
               << "  ann_cli evaluate --index index.ivf --queries queries.csv --topk 3 --nprobe 2 [--limit 100]\n"
               << "  ann_cli bench --index index.ivf --queries queries.csv [--mode ann|exact] [--topk 10] [--nprobe 1] [--min-duration 10] [--warmup 100]\n"
               << "All commands accept [--backend serial|openmp] (default serial); set OMP_NUM_THREADS for OpenMP.\n"
+              << "OpenMP search, evaluate and bench accept [--schedule static|dynamic|guided] [--candidate-chunk 256].\n"
+              << "Dynamic and guided also accept [--schedule-chunk 1] in units of candidate blocks.\n"
               << "CSV: one ID followed by numeric coordinates per row; no header.\n";
 }
 
@@ -256,6 +297,7 @@ int main(int argc, char** argv) {
             return 0;
         }
         if (command == "build") {
+            if (has_scan_options(args)) throw std::runtime_error("Scan scheduling options do not apply to build");
             auto data = ann::read_csv(required(args, "input"));
             ann::BuildOptions options;
             options.clusters = natural(args, "clusters", 4);
@@ -277,12 +319,13 @@ int main(int argc, char** argv) {
         }
         if (command == "search") {
             const auto backend = backend_option(args);
+            const auto scan = scan_options(args, backend);
             auto index = ann::IvfFlatIndex::load(required(args, "index"));
             auto query = ann::parse_vector(required(args, "query"));
             const auto k = natural(args, "topk", 10);
             const auto nprobe = natural(args, "nprobe", 1);
             const auto start = Clock::now();
-            auto result = index.search(query, k, nprobe, backend);
+            auto result = index.search(query, k, nprobe, backend, scan);
             const double microseconds = std::chrono::duration<double, std::micro>(Clock::now() - start).count();
             print_neighbors(index.dataset(), result);
             std::cerr << "search_us=" << microseconds << " results=" << result.size() << '\n';
@@ -290,6 +333,7 @@ int main(int argc, char** argv) {
         }
         if (command == "evaluate") {
             const auto backend = backend_option(args);
+            const auto scan = scan_options(args, backend);
             auto index = ann::IvfFlatIndex::load(required(args, "index"));
             auto queries = ann::read_csv(required(args, "queries"));
             if (queries.dimensions != index.dataset().dimensions)
@@ -303,10 +347,10 @@ int main(int argc, char** argv) {
             for (std::size_t i = 0; i < limit; ++i) {
                 std::vector<float> query(queries.row(i), queries.row(i) + queries.dimensions);
                 auto start = Clock::now();
-                const auto approximate = index.search(query, k, nprobe, backend);
+                const auto approximate = index.search(query, k, nprobe, backend, scan);
                 ann_us += std::chrono::duration<double, std::micro>(Clock::now() - start).count();
                 start = Clock::now();
-                const auto exact = ann::exact_topk(index.dataset(), query, k, backend);
+                const auto exact = ann::exact_topk(index.dataset(), query, k, backend, scan);
                 exact_us += std::chrono::duration<double, std::micro>(Clock::now() - start).count();
                 recall += ann::recall_at_k(approximate, exact, k);
             }

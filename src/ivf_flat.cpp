@@ -93,16 +93,15 @@ float squared_l2_simd(const float* a, const float* b, std::size_t dimensions) {
 
 // Chunks let even one long or unbalanced inverted list use all workers.
 template <typename Scan>
-std::vector<Neighbor> parallel_topk(std::size_t count, std::size_t k, Scan scan) {
-    constexpr std::size_t chunk_size = 256;
+std::vector<Neighbor> parallel_topk(std::size_t count, std::size_t k, const ScanOptions& options, Scan scan) {
+    if (options.candidate_chunk == 0 || options.schedule_chunk < 1)
+        throw std::runtime_error("Scan chunk sizes must be positive");
+    const auto chunk_size = options.candidate_chunk;
     std::vector<TopK> local;
     local.reserve(static_cast<std::size_t>(openmp_max_threads()));
     for (int i = 0; i < openmp_max_threads(); ++i) local.emplace_back(k);
     const std::size_t chunks = count / chunk_size + (count % chunk_size != 0);
-#ifdef _OPENMP
-#pragma omp parallel for schedule(static)
-#endif
-    for (std::size_t chunk = 0; chunk < chunks; ++chunk) {
+    const auto scan_chunk = [&](std::size_t chunk) {
 #ifdef _OPENMP
         const int worker = omp_get_thread_num();
 #else
@@ -110,6 +109,26 @@ std::vector<Neighbor> parallel_topk(std::size_t count, std::size_t k, Scan scan)
 #endif
         const std::size_t begin = chunk * chunk_size;
         scan(begin, begin + std::min(chunk_size, count - begin), local[static_cast<std::size_t>(worker)]);
+    };
+    switch (options.schedule) {
+    case ScanSchedule::static_:
+#ifdef _OPENMP
+#pragma omp parallel for schedule(static)
+#endif
+        for (std::size_t chunk = 0; chunk < chunks; ++chunk) scan_chunk(chunk);
+        break;
+    case ScanSchedule::dynamic:
+#ifdef _OPENMP
+#pragma omp parallel for schedule(dynamic, options.schedule_chunk)
+#endif
+        for (std::size_t chunk = 0; chunk < chunks; ++chunk) scan_chunk(chunk);
+        break;
+    case ScanSchedule::guided:
+#ifdef _OPENMP
+#pragma omp parallel for schedule(guided, options.schedule_chunk)
+#endif
+        for (std::size_t chunk = 0; chunk < chunks; ++chunk) scan_chunk(chunk);
+        break;
     }
     TopK merged(k);
     for (auto& top : local)
@@ -230,7 +249,8 @@ float squared_l2(const float* a, const float* b, std::size_t dimensions) {
     return d2;
 }
 
-std::vector<Neighbor> exact_topk(const Dataset& dataset, const std::vector<float>& query, std::size_t k, Backend backend) {
+std::vector<Neighbor> exact_topk(const Dataset& dataset, const std::vector<float>& query, std::size_t k,
+                                 Backend backend, const ScanOptions& scan) {
     // Data are validated at load/build time. Do not rescan every vector on every query:
     // that would artificially double the exact baseline's memory traffic.
     if (dataset.dimensions == 0 || dataset.size() == 0 ||
@@ -241,7 +261,7 @@ std::vector<Neighbor> exact_topk(const Dataset& dataset, const std::vector<float
     if (k == 0) throw std::runtime_error("topk must be positive");
     require_backend(backend);
     if (backend == Backend::openmp) {
-        return parallel_topk(dataset.size(), k, [&](std::size_t begin, std::size_t end, TopK& local) {
+        return parallel_topk(dataset.size(), k, scan, [&](std::size_t begin, std::size_t end, TopK& local) {
             for (std::size_t i = begin; i < end; ++i)
                 local.add({static_cast<std::uint32_t>(i), squared_l2_simd(query.data(), dataset.row(i), dataset.dimensions)});
         });
@@ -365,7 +385,8 @@ IvfFlatIndex IvfFlatIndex::build(Dataset dataset, const BuildOptions& options) {
     return index;
 }
 
-std::vector<Neighbor> IvfFlatIndex::search(const std::vector<float>& query, std::size_t k, std::size_t nprobe, Backend backend) const {
+std::vector<Neighbor> IvfFlatIndex::search(const std::vector<float>& query, std::size_t k, std::size_t nprobe,
+                                         Backend backend, const ScanOptions& scan) const {
     if (query.size() != dataset_.dimensions) throw std::runtime_error("Query dimensionality mismatch");
     if (k == 0) throw std::runtime_error("topk must be positive");
     if (nprobe == 0 || nprobe > lists_.size()) throw std::runtime_error("nprobe must be in [1, nlist]");
@@ -383,7 +404,7 @@ std::vector<Neighbor> IvfFlatIndex::search(const std::vector<float>& query, std:
         std::vector<std::size_t> offsets(nprobe + 1, 0);
         for (std::size_t p = 0; p < nprobe; ++p)
             offsets[p + 1] = offsets[p] + lists_[by_centroid[p].second].size();
-        return parallel_topk(offsets.back(), k, [&](std::size_t begin, std::size_t end, TopK& local) {
+        return parallel_topk(offsets.back(), k, scan, [&](std::size_t begin, std::size_t end, TopK& local) {
             auto probe = static_cast<std::size_t>(std::upper_bound(offsets.begin(), offsets.end(), begin) - offsets.begin() - 1);
             while (begin < end) {
                 const auto& list = lists_[by_centroid[probe].second];

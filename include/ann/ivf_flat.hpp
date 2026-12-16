@@ -29,6 +29,14 @@ enum class Backend { serial, openmp };
 bool openmp_available();
 int openmp_max_threads();
 
+enum class ScanSchedule { static_, dynamic, guided };
+
+struct ScanOptions {
+    ScanSchedule schedule = ScanSchedule::static_;
+    std::size_t candidate_chunk = 256; // candidate rows per loop iteration
+    int schedule_chunk = 1; // iterations per dynamic dispatch, or guided minimum
+};
+
 struct BuildOptions {
     std::size_t clusters = 4;
     std::size_t iterations = 20;
@@ -39,7 +47,7 @@ struct BuildOptions {
 
 float squared_l2(const float* a, const float* b, std::size_t dimensions);
 std::vector<Neighbor> exact_topk(const Dataset& dataset, const std::vector<float>& query, std::size_t k,
-                                 Backend backend = Backend::serial);
+                                 Backend backend = Backend::serial, const ScanOptions& scan = {});
 float recall_at_k(const std::vector<Neighbor>& retrieved, const std::vector<Neighbor>& exact, std::size_t k);
 
 class IvfFlatIndex {
@@ -49,7 +57,7 @@ public:
     void save(const std::string& filename) const;
 
     std::vector<Neighbor> search(const std::vector<float>& query, std::size_t k, std::size_t nprobe,
-                                 Backend backend = Backend::serial) const;
+                                 Backend backend = Backend::serial, const ScanOptions& scan = {}) const;
     const Dataset& dataset() const { return dataset_; }
     std::size_t clusters() const { return lists_.size(); }
     const std::vector<std::vector<std::uint32_t>>& lists() const { return lists_; }

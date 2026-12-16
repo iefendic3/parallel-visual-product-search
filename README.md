@@ -66,6 +66,8 @@ Build reports `train_seconds` for in-memory construction, excluding CSV loading 
 
 Index training parallelizes independent distance calculations but retains serial, ordered centroid accumulation and list population. For the same input and build options, this preserves the serial index's ordering and arithmetic. Search partitions candidate ranges, including within a single inverted list, and merges thread-local top-k results using row-index tie breaking. OpenMP search uses SIMD reduction inside each distance, so floating-point rounding can differ from serial and near-tied rankings may change; check results and recall on the actual workload. Thread startup and merging can outweigh benefits for small inputs. The index format is shared by both backends.
 
+For OpenMP `search`, `evaluate`, and `bench`, use `--schedule static|dynamic|guided` and `--candidate-chunk N` to set the policy and rows per scan block. The defaults are static and 256 rows. With dynamic or guided, `--schedule-chunk N` sets the number of blocks per dynamic assignment or the guided minimum (default 1). For example, `--schedule dynamic --candidate-chunk 256 --schedule-chunk 4` requests up to 1,024 candidate rows per assignment. The [performance report](reports/sequential-performance-report.html#scheduling) describes the scheduling experiment on the held-out ABO workload.
+
 ## Search local ABO images
 
 The local pipeline keeps two manifests: **`manifest-full.csv` preserves every

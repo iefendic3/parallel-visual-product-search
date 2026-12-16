@@ -123,6 +123,18 @@ class BenchmarkCliTest(unittest.TestCase):
             self.assertEqual(metrics['backend'], 'openmp')
             self.assertGreaterEqual(int(metrics['max_threads']), 1)
             self.assertEqual(metrics['warmup_checksum'], serial['warmup_checksum'])
+            self.assertEqual(metrics['schedule'], 'static')
+            self.assertEqual(metrics['candidate_chunk'], '256')
+            self.assertEqual(metrics['schedule_chunk'], 'not_applicable')
+            for schedule in ('dynamic', 'guided'):
+                with self.subTest(schedule=schedule):
+                    tuned = self.metrics(backend='openmp', nprobe=3, warmup=11, schedule=schedule,
+                                         **{'candidate-chunk': 2, 'schedule-chunk': 3})
+                    self.assertEqual(tuned['schedule'], schedule)
+                    self.assertEqual(tuned['candidate_chunk'], '2')
+                    self.assertEqual(tuned['schedule_chunk'], '3')
+                    self.assertEqual(tuned['warmup_checksum'], metrics['warmup_checksum'])
+        self.assertNotEqual(self.bench(backend='serial', schedule='dynamic').returncode, 0)
 
     def test_zero_warmup_and_topk_larger_than_database(self):
         metrics = self.metrics(warmup=0, topk=100, nprobe=3)
