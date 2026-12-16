@@ -21,6 +21,8 @@ A local ABO pipeline prepares product/image metadata, generates normalized OpenC
 
 ## Build and test
 
+Start with the [quick setup and demo guide](QUICKSTART.md) to build OpenMP, search the full ABO catalog, and compare schedules on the held-out benchmark using the companion data archive.
+
 The serial C++ engine requires a C++17 compiler, with optional CMake 3.16+. The OpenMP backend additionally needs a compiler and runtime with OpenMP support. The image pipeline separately requires Python 3.10+ and [requirements-embeddings.txt](requirements-embeddings.txt).
 
 ```bash
